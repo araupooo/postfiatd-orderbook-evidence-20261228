@@ -1,0 +1,57 @@
+PASS q01-higher-out-per-in-better got=True expected=True
+PASS q02-equal-quality got=True expected=True
+PASS q03-worse-quality-lower got=True expected=True
+PASS q05-composed-product got=15/8 expected=15/8
+PASS q07-ceil-in-caps-in got=(40, 20) expected=(40, 20)
+PASS q09-ceil-out-caps-out got=(40, 20) expected=(40, 20)
+PASS q11-ceil-in-clamps-out-no-creation got=(90, 30) expected=(90, 30)
+PASS q12-ceil-out-clamps-in-no-creation got=(30, 90) expected=(30, 90)
+PASS q13-tick-min-3 got=True expected=True
+PASS b01-book-in-out-domain got=('USD/gw', 'XRP', 'd1') expected=('USD/gw', 'XRP', 'd1')
+PASS b02-reversed-swaps-in-out got=('B', 'A', 'd1') expected=('B', 'A', 'd1')
+PASS b04-booktip-highest-quality-first got=['hi', 'mid', 'lo'] expected=['hi', 'mid', 'lo']
+PASS b06-booktip-step-advances got=(True, 'x', ['y']) expected=(True, 'x', ['y'])
+PASS b07-booktip-empty-dir-skipped got=(True, 'y', []) expected=(True, 'y', [])
+PASS b08-booktip-exhausted got=(False, None, []) expected=(False, None, [])
+PASS s01-missing-removed got=missing expected=missing
+PASS s02-expired-at-boundary got=expired expected=expired
+PASS s04-zero-amount-removed got=zero-amount expected=zero-amount
+PASS s05-deep-frozen-removed got=deep-frozen expected=deep-frozen
+PASS s06-out-of-domain-removed got=out-of-domain expected=out-of-domain
+PASS s07-found-unfunded-perm got=('found-unfunded', True) expected=('found-unfunded', True)
+PASS s08-became-unfunded-transient got=('became-unfunded', False) expected=('became-unfunded', False)
+PASS s09-found-tiny-perm got=found-tiny expected=found-tiny
+PASS s10-became-tiny-transient got=became-tiny expected=became-tiny
+PASS s11-funded-valid-kept got=keep expected=keep
+PASS s13-step-counter-limit got=(True, False) expected=(True, False)
+PASS c02-nonpassive-equal-crosses got=True expected=True
+PASS c03-passive-equal-does-not-cross got=False expected=False
+PASS c04-passive-better-crosses got=True expected=True
+PASS c05-worse-never-crosses got=False expected=False
+PASS c06-autobridge-step-no-threshold-prune got=True expected=True
+PASS c07-default-step-threshold-prunes got=False expected=False
+PASS c08-self-cross-default-deletes-old got=delete-old-offer expected=delete-old-offer
+PASS c09-self-cross-autobridge-not-deleted got=no-self-cross-rule expected=no-self-cross-rule
+PASS c10-other-owner-not-self-cross got=no-self-cross-rule expected=no-self-cross-rule
+PASS c12-waive-in-alice-pays-alice got=True expected=True
+PASS c13-waive-out-book-to-owner got=(True, False) expected=(True, False)
+PASS a01-autobridge-both-issued got=True expected=True
+PASS a02-no-autobridge-in-native got=False expected=False
+PASS a04-autobridge-quality-composes got=True expected=True
+PASS a05-sendmax-gateway-rate got=110 expected=110
+PASS a06-sendmax-capped-by-balance got=105 expected=105
+PASS a08-flowcross-unfunded got=tecUNFUNDED_OFFER expected=tecUNFUNDED_OFFER
+PASS a09-flowcross-sell-deliver-max got=max expected=max
+PASS a10-fillorkill-no-partial got=False expected=False
+PASS a11-remainder-nonsell-preserves-quality got=(70, 35) expected=(70, 35)
+PASS a12-remainder-sell-preserves-quality got=(70, 35) expected=(70, 35)
+PASS a13-remainder-funds-exhausted-clears got=(0, 0) expected=(0, 0)
+PASS a15-fully-crossed-no-place got=fully-crossed-no-place expected=fully-crossed-no-place
+PASS a16-fillorkill-remainder-killed got=tecKILLED expected=tecKILLED
+PASS a17-ioc-remainder-cancelled got=cancel-remainder expected=cancel-remainder
+PASS a18-ioc-uncrossed-killed got=tecKILLED expected=tecKILLED
+PASS a19-place-remainder-after-partial got=place-remainder expected=place-remainder
+PASS a21-reserve-uncrossed got=tecINSUF_RESERVE_OFFER expected=tecINSUF_RESERVE_OFFER
+passed 54/54
+sha256 15300d276625ca38ba4e07a9beeab2ee1ff7b3118c0c7071907dc85e2a61e3f9
+synthetic model; does not execute postfiatd

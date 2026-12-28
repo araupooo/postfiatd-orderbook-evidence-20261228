@@ -1,0 +1,333 @@
+{
+  "executes_postfiatd": false,
+  "passed": 54,
+  "results": [
+    {
+      "expected": "True",
+      "got": "True",
+      "id": "q01-higher-out-per-in-better",
+      "pass": true
+    },
+    {
+      "expected": "True",
+      "got": "True",
+      "id": "q02-equal-quality",
+      "pass": true
+    },
+    {
+      "expected": "True",
+      "got": "True",
+      "id": "q03-worse-quality-lower",
+      "pass": true
+    },
+    {
+      "expected": "15/8",
+      "got": "15/8",
+      "id": "q05-composed-product",
+      "pass": true
+    },
+    {
+      "expected": "(40, 20)",
+      "got": "(40, 20)",
+      "id": "q07-ceil-in-caps-in",
+      "pass": true
+    },
+    {
+      "expected": "(40, 20)",
+      "got": "(40, 20)",
+      "id": "q09-ceil-out-caps-out",
+      "pass": true
+    },
+    {
+      "expected": "(90, 30)",
+      "got": "(90, 30)",
+      "id": "q11-ceil-in-clamps-out-no-creation",
+      "pass": true
+    },
+    {
+      "expected": "(30, 90)",
+      "got": "(30, 90)",
+      "id": "q12-ceil-out-clamps-in-no-creation",
+      "pass": true
+    },
+    {
+      "expected": "True",
+      "got": "True",
+      "id": "q13-tick-min-3",
+      "pass": true
+    },
+    {
+      "expected": "('USD/gw', 'XRP', 'd1')",
+      "got": "('USD/gw', 'XRP', 'd1')",
+      "id": "b01-book-in-out-domain",
+      "pass": true
+    },
+    {
+      "expected": "('B', 'A', 'd1')",
+      "got": "('B', 'A', 'd1')",
+      "id": "b02-reversed-swaps-in-out",
+      "pass": true
+    },
+    {
+      "expected": "['hi', 'mid', 'lo']",
+      "got": "['hi', 'mid', 'lo']",
+      "id": "b04-booktip-highest-quality-first",
+      "pass": true
+    },
+    {
+      "expected": "(True, 'x', ['y'])",
+      "got": "(True, 'x', ['y'])",
+      "id": "b06-booktip-step-advances",
+      "pass": true
+    },
+    {
+      "expected": "(True, 'y', [])",
+      "got": "(True, 'y', [])",
+      "id": "b07-booktip-empty-dir-skipped",
+      "pass": true
+    },
+    {
+      "expected": "(False, None, [])",
+      "got": "(False, None, [])",
+      "id": "b08-booktip-exhausted",
+      "pass": true
+    },
+    {
+      "expected": "missing",
+      "got": "missing",
+      "id": "s01-missing-removed",
+      "pass": true
+    },
+    {
+      "expected": "expired",
+      "got": "expired",
+      "id": "s02-expired-at-boundary",
+      "pass": true
+    },
+    {
+      "expected": "zero-amount",
+      "got": "zero-amount",
+      "id": "s04-zero-amount-removed",
+      "pass": true
+    },
+    {
+      "expected": "deep-frozen",
+      "got": "deep-frozen",
+      "id": "s05-deep-frozen-removed",
+      "pass": true
+    },
+    {
+      "expected": "out-of-domain",
+      "got": "out-of-domain",
+      "id": "s06-out-of-domain-removed",
+      "pass": true
+    },
+    {
+      "expected": "('found-unfunded', True)",
+      "got": "('found-unfunded', True)",
+      "id": "s07-found-unfunded-perm",
+      "pass": true
+    },
+    {
+      "expected": "('became-unfunded', False)",
+      "got": "('became-unfunded', False)",
+      "id": "s08-became-unfunded-transient",
+      "pass": true
+    },
+    {
+      "expected": "found-tiny",
+      "got": "found-tiny",
+      "id": "s09-found-tiny-perm",
+      "pass": true
+    },
+    {
+      "expected": "became-tiny",
+      "got": "became-tiny",
+      "id": "s10-became-tiny-transient",
+      "pass": true
+    },
+    {
+      "expected": "keep",
+      "got": "keep",
+      "id": "s11-funded-valid-kept",
+      "pass": true
+    },
+    {
+      "expected": "(True, False)",
+      "got": "(True, False)",
+      "id": "s13-step-counter-limit",
+      "pass": true
+    },
+    {
+      "expected": "True",
+      "got": "True",
+      "id": "c02-nonpassive-equal-crosses",
+      "pass": true
+    },
+    {
+      "expected": "False",
+      "got": "False",
+      "id": "c03-passive-equal-does-not-cross",
+      "pass": true
+    },
+    {
+      "expected": "True",
+      "got": "True",
+      "id": "c04-passive-better-crosses",
+      "pass": true
+    },
+    {
+      "expected": "False",
+      "got": "False",
+      "id": "c05-worse-never-crosses",
+      "pass": true
+    },
+    {
+      "expected": "True",
+      "got": "True",
+      "id": "c06-autobridge-step-no-threshold-prune",
+      "pass": true
+    },
+    {
+      "expected": "False",
+      "got": "False",
+      "id": "c07-default-step-threshold-prunes",
+      "pass": true
+    },
+    {
+      "expected": "delete-old-offer",
+      "got": "delete-old-offer",
+      "id": "c08-self-cross-default-deletes-old",
+      "pass": true
+    },
+    {
+      "expected": "no-self-cross-rule",
+      "got": "no-self-cross-rule",
+      "id": "c09-self-cross-autobridge-not-deleted",
+      "pass": true
+    },
+    {
+      "expected": "no-self-cross-rule",
+      "got": "no-self-cross-rule",
+      "id": "c10-other-owner-not-self-cross",
+      "pass": true
+    },
+    {
+      "expected": "True",
+      "got": "True",
+      "id": "c12-waive-in-alice-pays-alice",
+      "pass": true
+    },
+    {
+      "expected": "(True, False)",
+      "got": "(True, False)",
+      "id": "c13-waive-out-book-to-owner",
+      "pass": true
+    },
+    {
+      "expected": "True",
+      "got": "True",
+      "id": "a01-autobridge-both-issued",
+      "pass": true
+    },
+    {
+      "expected": "False",
+      "got": "False",
+      "id": "a02-no-autobridge-in-native",
+      "pass": true
+    },
+    {
+      "expected": "True",
+      "got": "True",
+      "id": "a04-autobridge-quality-composes",
+      "pass": true
+    },
+    {
+      "expected": "110",
+      "got": "110",
+      "id": "a05-sendmax-gateway-rate",
+      "pass": true
+    },
+    {
+      "expected": "105",
+      "got": "105",
+      "id": "a06-sendmax-capped-by-balance",
+      "pass": true
+    },
+    {
+      "expected": "tecUNFUNDED_OFFER",
+      "got": "tecUNFUNDED_OFFER",
+      "id": "a08-flowcross-unfunded",
+      "pass": true
+    },
+    {
+      "expected": "max",
+      "got": "max",
+      "id": "a09-flowcross-sell-deliver-max",
+      "pass": true
+    },
+    {
+      "expected": "False",
+      "got": "False",
+      "id": "a10-fillorkill-no-partial",
+      "pass": true
+    },
+    {
+      "expected": "(70, 35)",
+      "got": "(70, 35)",
+      "id": "a11-remainder-nonsell-preserves-quality",
+      "pass": true
+    },
+    {
+      "expected": "(70, 35)",
+      "got": "(70, 35)",
+      "id": "a12-remainder-sell-preserves-quality",
+      "pass": true
+    },
+    {
+      "expected": "(0, 0)",
+      "got": "(0, 0)",
+      "id": "a13-remainder-funds-exhausted-clears",
+      "pass": true
+    },
+    {
+      "expected": "fully-crossed-no-place",
+      "got": "fully-crossed-no-place",
+      "id": "a15-fully-crossed-no-place",
+      "pass": true
+    },
+    {
+      "expected": "tecKILLED",
+      "got": "tecKILLED",
+      "id": "a16-fillorkill-remainder-killed",
+      "pass": true
+    },
+    {
+      "expected": "cancel-remainder",
+      "got": "cancel-remainder",
+      "id": "a17-ioc-remainder-cancelled",
+      "pass": true
+    },
+    {
+      "expected": "tecKILLED",
+      "got": "tecKILLED",
+      "id": "a18-ioc-uncrossed-killed",
+      "pass": true
+    },
+    {
+      "expected": "place-remainder",
+      "got": "place-remainder",
+      "id": "a19-place-remainder-after-partial",
+      "pass": true
+    },
+    {
+      "expected": "tecINSUF_RESERVE_OFFER",
+      "got": "tecINSUF_RESERVE_OFFER",
+      "id": "a21-reserve-uncrossed",
+      "pass": true
+    }
+  ],
+  "sha256": "15300d276625ca38ba4e07a9beeab2ee1ff7b3118c0c7071907dc85e2a61e3f9",
+  "synthetic": true,
+  "total": 54
+}
